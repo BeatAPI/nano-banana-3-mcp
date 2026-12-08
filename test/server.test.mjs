@@ -41,7 +41,7 @@ test('beatapi-nano-banana-3-mcp stdio initialize, tools/list, and zero-key specs
     const specs = await call('tools/call', { name: 'nano_banana3_pricing_and_specs', arguments: {} });
     assert.equal(specs.result.isError, undefined);
     const parsed = JSON.parse(specs.result.content[0].text);
-    assert.equal(parsed.defaultModel, "nano-banana-2.1");
+    assert.equal(parsed.defaultModel, "nano-banana-3");
   } finally {
     child.kill('SIGTERM');
   }
