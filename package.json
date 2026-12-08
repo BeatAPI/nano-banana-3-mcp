@@ -1,6 +1,6 @@
 {
   "name": "@beatapi/nano-banana-3-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "BeatAPI MCP server for Nano Banana 3: Nano Banana 3 watchlist integration running today on BeatAPI live Nano Banana 2.1 & Pro (1K–4K generation and 14-image editing from $0.016/img).",
   "type": "module",
   "main": "dist/index.js",

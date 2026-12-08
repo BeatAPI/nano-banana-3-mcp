@@ -1,7 +1,7 @@
 {
   "name": "nano-banana-3-mcp",
   "description": "BeatAPI MCP server for Nano Banana 3 (live nano-banana-2.1) in Cursor, Claude, Windsurf, and any MCP client.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "BeatAPI",
     "url": "https://beatapi.io"

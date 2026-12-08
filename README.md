@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Nano Banana 3 / Nano Banana 3.0 MCP Server by BeatAPI" width="100%" />
+</p>
+
 # Nano Banana 3 / Nano Banana 3.0 API MCP Server — Claude, Cursor & Windsurf (by BeatAPI)
 
 [![CI](https://github.com/BeatAPI/nano-banana-3-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/BeatAPI/nano-banana-3-mcp/actions/workflows/ci.yml)
@@ -22,7 +26,7 @@ flowchart LR
   B -->|"Optional local media"| C["POST /v1/files"]
   C -->|"Public HTTPS URL"| B
   B -->|"Idempotency-Key + model=nano-banana-2.1"| D["POST /v1/images/tasks"]
-  D -->|"task_id"| E["Poll GET /v1/tasks/{id}"]
+  D -->|"task_id"| E["Poll GET /v1/tasks/{id} or Webhook"]
   E -->|"succeeded"| F["PNG / JPEG Image URL + Usage Receipt"]
   E -->|"failed / moderated"| G["100% Automatic Refund"]
 ```
@@ -113,6 +117,22 @@ docker run --rm -p 8000:8000 -e MCP_TRANSPORT=http -e BEATAPI_API_KEY="$BEATAPI_
 - *"Generate a 2K 16:9 editorial product shot of matte titanium headphones on dark slate with `nano_banana3_generate_image`."*
 - *"Upload `./product.png` and `./background.png` via `nano_banana3_upload_file`, then composite them with natural window shadows using `nano_banana3_edit_image`."*
 - *"Switch to `nano-banana-pro` for a 4K poster with crisp headline typography."*
+
+## Production Prompt & Workflow Cookbook (Nano Banana 2.1 & Pro)
+
+Live `nano-banana-2.1` delivers **$0.016/image at 1K** and supports up to **14 simultaneous reference images**, making it ideal for e-commerce pipelines and multi-asset brand systems:
+
+### Recipe 1: 14-Reference E-Commerce Catalog Consistency
+- Pass product angles + texture swatches + moodboard shots in `images: [url1, url2, ...]`:
+  > *"Place the brushed aluminum espresso grinder from the first three reference images onto the warm oak kitchen counter from image 4, keeping the engraved logo crisp and adding soft 45-degree morning window shadows."*
+- Recommended tier: `model: "nano-banana-2.1"`, `resolution: "2K"`, `output_format: "png"` (**$0.018/image**).
+
+### Recipe 2: Typography-Heavy 4K Key Visuals (`nano-banana-pro`)
+- When rendering posters, packaging labels, or UI mockups with exact headlines, switch to `model: "nano-banana-pro"`, `resolution: "4K"` (**$0.044/image**):
+  > *"Swiss modernist exhibition poster on textured off-white cotton paper. Bold Helvetica headline reading 'AUTUMN ACOUSTICS 2026', cobalt geometric wave motif below, crisp micro-printed dates in lower left."*
+
+### Recipe 3: High-Throughput 1K Exploration → 4K Production
+- Generate 10 layout candidates at `1K` (**$0.16 total**), pick the strongest composition, and re-render or edit at `4K` (**$0.035**).
 
 ## Raw BeatAPI REST Equivalent
 
