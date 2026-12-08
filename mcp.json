@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "nano-banana-3": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:BeatAPI/nano-banana-3-mcp"
+      ],
+      "env": {
+        "BEATAPI_API_KEY": "sk-your-beatapi-key"
+      }
+    }
+  }
+}
