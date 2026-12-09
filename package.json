@@ -64,5 +64,8 @@
     "tsx": "^4.19.3",
     "typescript": "^5.8.2"
   },
-  "mcpName": "io.github.BeatAPI/nano-banana-3-mcp"
+  "mcpName": "io.github.BeatAPI/nano-banana-3-mcp",
+  "publishConfig": {
+    "access": "public"
+  }
 }
