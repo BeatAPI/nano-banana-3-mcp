@@ -8,11 +8,12 @@
 [![Release](https://img.shields.io/github/v/release/BeatAPI/nano-banana-3-mcp?style=flat-square&color=1258ff)](https://github.com/BeatAPI/nano-banana-3-mcp/releases)
 [![Powered by BeatAPI](https://img.shields.io/badge/Powered%20by-BeatAPI-1258ff?style=flat-square)](https://beatapi.io/nano-banana-3-api)
 [![MCP Compatible](https://img.shields.io/badge/MCP-1.0%20Compatible-22c55e?style=flat-square)](https://modelcontextprotocol.io)
+[![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-Listed-6366f1?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.BeatAPI%2Fnano-banana-3-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
 **[Connect to Hosted MCP](https://beatapi.io/mcp)** in any Streamable HTTP client with a private Bearer credential, or run this local TypeScript MCP server for dedicated **Nano Banana 3 Beta** tools and offline pricing inspection. [Client setup guide](https://docs.beatapi.io/integrations/mcp)
 
-> **Live on BeatAPI:** **LIVE NOW ON BEATAPI (`nano-banana-3-beta`):** Google **Nano Banana 3** is live in production on **[beatapi.io/nano-banana-3-api](https://beatapi.io/nano-banana-3-api)** (EN/ZH/JA/KO) at **up to 85% off Google list** — **1K & 2K `$0.025/img`**, **4K `$0.035/img`** (69% off `$0.113`), **8K `$0.05/img`** (85% off `$0.3402`). Supports native `background: "transparent"` PNG, `upscale: true` (2K–8K), `layers: true` PNG layer decomposition, 1–3 PDF `documents`, and MP4/YouTube `videos` inputs on `POST /v1/images/tasks`.
+> **Live on BeatAPI (`nano-banana-3-beta`):** Google **Nano Banana 3** is live in production on **[beatapi.io/nano-banana-3-api](https://beatapi.io/nano-banana-3-api)** (EN/ZH/JA/KO) at **up to 85% off Google list** — **1K & 2K `$0.025/img`**, **4K `$0.035/img`** (69% off `$0.113`), **8K `$0.05/img`** (85% off `$0.3402`). Supports native `background: "transparent"` PNG, `upscale: true` (2K–8K), `layers: true` PNG layer decomposition, 1–3 PDF `documents`, and MP4/YouTube `videos` inputs on `POST /v1/images/tasks`.
 
 Production-ready **TypeScript Model Context Protocol (MCP) server** strictly matching BeatAPI's live **`nano-banana-3-beta`** OpenAPI contract (`POST /v1/images/tasks`, `additionalProperties: false`). Supports **1K–8K generation**, **native `background: "transparent"` PNG**, dedicated **`upscale: true` (2K–8K)**, **`layers: true` PNG layer splitting**, **1–3 PDF `documents`**, and **MP4/YouTube `videos`** inputs across **stdio** and **Streamable HTTP** (`/mcp`).
 
