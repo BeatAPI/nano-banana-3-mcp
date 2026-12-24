@@ -13,7 +13,7 @@
 [![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-00B388?style=flat-square)](https://apify.com/beatapi/beatapi-nano-banana-3)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
-**[Connect to Hosted MCP](https://beatapi.io/mcp)** in any Streamable HTTP client with a private Bearer credential, or run this local TypeScript MCP server for dedicated **Nano Banana 3 Beta** tools and offline pricing inspection. [Client setup guide](https://docs.beatapi.io/integrations/mcp)
+**[Connect to Hosted MCP](https://beatapi.io/mcp)** in any Streamable HTTP client with a private Bearer credential, or run this local TypeScript MCP server for dedicated **Nano Banana 3 Beta** tools and offline pricing inspection. [Client setup guide](https://beatapi.io/docs/integrations/mcp)
 
 > **Live on BeatAPI (`nano-banana-3-beta`):** Google **Nano Banana 3** is live in production on **[beatapi.io/nano-banana-3-api](https://beatapi.io/nano-banana-3-api)** (EN/ZH/JA/KO) at **up to 85% off Google list** — **1K & 2K `$0.025/img`**, **4K `$0.035/img`** (69% off `$0.113`), **8K `$0.05/img`** (85% off `$0.3402`). Supports native `background: "transparent"` PNG, `upscale: true` (2K–8K), `layers: true` PNG layer decomposition, 1–3 PDF `documents`, and MP4/YouTube `videos` inputs on `POST /v1/images/tasks`.
 
