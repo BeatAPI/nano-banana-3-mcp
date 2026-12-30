@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.BeatAPI/nano-banana-3-mcp",
   "title": "Nano Banana 3 Image MCP — BeatAPI",
-  "description": "Live Nano Banana 3 Beta MCP on BeatAPI: 1K-8K ($0.025-$0.05), transparent PNG, upscale & layers.",
+  "description": "Nano Banana 3 MCP server for image generation, transparent PNGs, layers and 8K upscaling.",
   "websiteUrl": "https://beatapi.io/nano-banana-3-api",
   "icons": [
     {
@@ -38,7 +38,7 @@
         },
         {
           "name": "BEATAPI_MODEL",
-          "description": "Optional model ID override (defaults to nano-banana-3-beta; also supports nano-banana-2.1, nano-banana-pro)",
+          "description": "Optional model ID override",
           "isRequired": false,
           "isSecret": false
         }
