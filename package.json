@@ -1,6 +1,6 @@
 {
   "name": "@beatapi/nano-banana-3-mcp",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Nano Banana 3 MCP server for image generation, transparent PNGs, layers and 8K upscaling.",
   "type": "module",
   "main": "dist/index.js",

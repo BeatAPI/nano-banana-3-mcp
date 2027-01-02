@@ -20,12 +20,12 @@
     "url": "https://github.com/BeatAPI/nano-banana-3-mcp",
     "source": "github"
   },
-  "version": "2.1.1",
+  "version": "2.1.2",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@beatapi/nano-banana-3-mcp",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "transport": {
         "type": "stdio"
       },
